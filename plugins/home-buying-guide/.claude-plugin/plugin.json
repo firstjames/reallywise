@@ -1,0 +1,19 @@
+{
+  "name": "home-buying-guide",
+  "version": "0.1.0",
+  "description": "Step-by-step guidance for U.S. homebuyers: affordability, pre-approval, comps, offers, contingencies, inspection, appraisal and closing.",
+  "author": {
+    "name": "ReallyWise.ai"
+  },
+  "license": "MIT",
+  "keywords": [
+    "real-estate",
+    "home-buying",
+    "mortgage",
+    "homebuyer",
+    "closing",
+    "inspection"
+  ],
+  "homepage": "https://github.com/firstjames/reallywise",
+  "repository": "https://github.com/firstjames/reallywise"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "reallywise",
+  "owner": {
+    "name": "ReallyWise.ai"
+  },
+  "metadata": {
+    "description": "Claude plugins from ReallyWise.ai for home buyers and residential real estate."
+  },
+  "plugins": [
+    {
+      "name": "home-buying-guide",
+      "source": "./plugins/home-buying-guide",
+      "description": "Step-by-step guidance for U.S. homebuyers: affordability, pre-approval, comps, offers, contingencies, inspection, appraisal and closing.",
+      "version": "0.1.0",
+      "author": {
+        "name": "ReallyWise.ai"
+      },
+      "license": "MIT",
+      "keywords": [
+        "real-estate",
+        "home-buying",
+        "mortgage",
+        "homebuyer",
+        "closing",
+        "inspection"
+      ]
+    }
+  ]
+}
