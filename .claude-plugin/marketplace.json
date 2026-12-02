@@ -11,7 +11,7 @@
       "name": "home-buying-guide",
       "source": "./plugins/home-buying-guide",
       "description": "Step-by-step guidance for U.S. homebuyers: affordability, pre-approval, comps, offers, contingencies, inspection, appraisal and closing.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "ReallyWise.ai"
       },
